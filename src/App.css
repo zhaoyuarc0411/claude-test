@@ -1,0 +1,19 @@
+.dashboard {
+  min-height: 100vh;
+}
+
+.index-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 0 24px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .index-grid {
+    grid-template-columns: 1fr;
+    padding: 0 16px 16px;
+  }
+}
